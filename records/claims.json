@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cost-a",
+    "fund": "g-a",
+    "evidence": "west-42",
+    "state": "draft",
+    "submitted_by": "a1"
+  },
+  {
+    "id": "cost-b",
+    "fund": "g-b",
+    "evidence": "east-42",
+    "state": "draft",
+    "submitted_by": "b2"
+  },
+  {
+    "id": "paid-independent",
+    "fund": "g-b",
+    "evidence": "east-52",
+    "state": "paid",
+    "paid_at": 37
+  }
+]

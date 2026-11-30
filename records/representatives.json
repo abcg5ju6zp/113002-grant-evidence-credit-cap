@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a-rep",
+    "issuer": "uni-a",
+    "subject": "a1",
+    "person": "s1",
+    "fund": "g-a",
+    "until": 80
+  },
+  {
+    "id": "b-rep",
+    "issuer": "uni-b",
+    "subject": "b2",
+    "person": "s2",
+    "fund": "g-b",
+    "until": 85
+  },
+  {
+    "id": "dual-id",
+    "issuer": "uni-b",
+    "subject": "b-s1",
+    "person": "s1",
+    "fund": "g-b",
+    "until": 40
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cert-a",
+    "issuer": "reg-7",
+    "original": "evt-42",
+    "aliases": [
+      "west-42",
+      "east-42"
+    ],
+    "max_claims": 1
+  },
+  {
+    "id": "cert-b",
+    "issuer": "reg-7",
+    "original": "evt-52",
+    "aliases": [
+      "east-52"
+    ],
+    "max_claims": 1
+  },
+  {
+    "id": "amend-verified",
+    "issuer": "reg-7",
+    "alias": "east-42",
+    "prior": "evt-42",
+    "current": "evt-52",
+    "at": 65
+  }
+]
