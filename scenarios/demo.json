@@ -1,0 +1,11 @@
+[
+  { "op": "window", "alias": "west-42" },
+  { "op": "describe", "claim": "cost-a", "party": "a1" },
+  { "op": "submit", "claim": "cost-a", "requestId": "demo-1", "party": "uni-a", "amount": 100 },
+  { "op": "submit", "claim": "cost-b", "requestId": "demo-2", "party": "uni-b" },
+  { "op": "window", "alias": "east-42" },
+  { "op": "describe", "claim": "cost-b", "party": "b2" },
+  { "op": "advance", "at": 65 },
+  { "op": "window", "alias": "east-52" },
+  { "op": "review", "receipt": "seed-paid-independent", "decision": "upheld" }
+]
